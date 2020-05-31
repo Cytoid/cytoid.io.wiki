@@ -5,6 +5,7 @@
 | record.reindex.all | Recreate records index. (Resource intensive) |
 | record.reindex.template | Put record index template |
 | record.created | Emitted when level was uploaded |
+| record.reindex.leaderboard | Reindex the leaderboard |
 | level.reindex.all | Reindex all levels |
 | level.reindex.template | Put level index template |
 | level.reindex | Reindex one level |
