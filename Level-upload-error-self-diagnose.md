@@ -32,4 +32,6 @@ You need to specify at least one chart in the level.
 This error occurs when we're unable to create a preview for your music. Check that your audio file is valid.
 
 
+## value id does not match regex '^[a-z0-9_]+([-_.][a-z0-9_]+)+$'
+This is essentially saying your level id must be following a specific format: lowercase letters or numbers connected by ".", "-" or "_".
 
